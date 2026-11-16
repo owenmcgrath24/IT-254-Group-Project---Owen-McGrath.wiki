@@ -1,0 +1,16 @@
+Welcome to the IT-254-Group-Project---Owen-McGrath wiki!
+
+For our IT 254 Group Project we are using a radar sensor that we bought to make a working heartbeat sensor/radar that can detect people and animals through walls and show the direction of the person or animal in range. For our AI integration we are planning on training an AI model to differentiate between a human and pet an to detect when a human falls by determining when the vertical distance of the human falls drastically.
+
+For this project we determined that the hardware that we need is a display (to show where the human or pet is), a 24Ghz mmWave human presence detector (sensor), a Raspberry Pi 5, and an Arduino.
+
+For the display we are planning on using a standard monitor as this is the most cost effective option.
+
+For the sensor we are using the JMT HLK-LD2450 24GHz Trajectory Sensor which we bought from Amazon. The link is below:
+[Link](https://www.amazon.com/dp/B0CGNMCTRC?lv=shuf&crid=9ADOJ38J4V9M&keywords=24%2Bghz%2Bmmwave%2Bpresence%2Bsensor&sprefix=24%2Bghz%2Caps%2C124&th=1&dib_tag=se&dib=eyJ2IjoiMSJ9.WHTfjclpe1YJVPHiE7t87HldwYrcNCaLtbl-6ToFctkhVAB1RuAnwuTZVsvUi8nUWWTbSWc_x0jsWAyGQ1r8LOTXOYlRs6kSA4GRgPII6VjZtUvt-DqPEm17jdklRiTAcXowa7wznQXIuSTgq4VOJeuikcDDsZAY772rJWMiZRSdXl3m-OulVd5DxGh0KeiO2GDQwwNERzxJuO8HgfaeAmNRcTaFQrRFzmgq25Drn18.H8XqLWKXP7U4hI8mJ_o33GPT1__0TEH48cyLCtG5GLU&qid=1792093985&sr=8-5&channelId=500&ref_=sr_1_5&plpRedirect=mhFallback)
+
+The connections between the sensor module and the Raspberry pi in table form is included as a photo in this repository.
+
+A diagram of the sensor module is also included.
+
+

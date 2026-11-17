@@ -25,3 +25,6 @@ Second Meeting:
 * Ran one iteration of the training data script and ran into a problem where we collected no data. We eventually found out that the sensor's connections to the PI had been wrong, causing it to not collect any data from the sensor
 * After fixing the wiring problem with the sensor, we ran two iterations of the training data script
 * Concluded the second meeting after getting desirable results and a text display in the Raspberry PI command prompt
+
+Third Meeting:
+* Hasn't occurred yet but will likely work on and hopefully get a working visual display and train the AI to detect different states that a human is in

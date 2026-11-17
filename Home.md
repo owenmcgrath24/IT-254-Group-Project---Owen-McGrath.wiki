@@ -2,6 +2,8 @@ Welcome to the IT-254-Group-Project---Owen-McGrath wiki!
 
 For our IT 254 Group Project we are using a radar sensor that we bought to make a working heartbeat sensor/radar that can detect people and animals through walls and show the direction of the person or animal in range. For our AI integration we are planning on training an AI model to differentiate between when a human is roaming, crawling, or falling.
 
+Some practical applications for our project are firefighting, police situations, and security.
+
 For this project we determined that the hardware that we need is a display (to show where the human or pet is), a 24Ghz mmWave human presence detector (sensor), a Raspberry Pi 5, and an Arduino.
 
 For the display we are planning on using a standard monitor as this is the most cost effective option.

@@ -4,7 +4,7 @@ For our IT 254 Group Project we are using a radar sensor that we bought to make 
 
 Some practical applications for our project are firefighting, police situations, and security.
 
-For this project we determined that the hardware that we need is a display (to show where the human or pet is), a 24Ghz mmWave human presence detector (sensor), a Raspberry Pi 5, and an Arduino.
+For this project we determined that the hardware that we need is a display to show if there is a human nearby or not, a 24Ghz mmWave human presence detector (sensor), a Raspberry Pi 5, and an Arduino.
 
 For the display we are planning on using a standard monitor as this is the most cost effective option.
 
@@ -16,5 +16,3 @@ The connections between the sensor module and the Raspberry pi in table form is 
 A diagram of the sensor module is also included.
 
 My contributions to the project include writing part of our progress documentation and assisting with setting up the AI script on the Raspberry Pi. I also helped with training the AI to do the differentiaitng and setting up the display.
-
-

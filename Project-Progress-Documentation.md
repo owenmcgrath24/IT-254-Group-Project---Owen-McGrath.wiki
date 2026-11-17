@@ -17,7 +17,7 @@ Second Meeting:
 * Uninstalled Ollama
 * Installed Homebrew to install llama
 * Installed llama
-* Using Closed-Form Continuous Time (CfC) network instead of LiquidAI LFM models because it is a more efficient use of resources
+* Decided to use Closed-Form Continuous Time (CfC) network instead of LiquidAI LFM models because it is a more efficient use of resources for our specific project
 * Installed torch
 * Tested first AI script
 * Tweaked some parts of the AI script to make the location of the object more understandable and presentable for demo

@@ -1,4 +1,17 @@
-* Ordered sensor
+Before First Meeting:
+* Discussed ideas for project
+* Decided on Heartbeat Sensor/Motion Detector
+* Jack ordered the HLK-LD2450 sensor
+* Uriah researched the cable connections for the Raspberry PI and sensor
+
+First Meeting:
+* We tested the connectivity to the radar/sensor
+* Used Gemini to help us create a script to verify the connection between the sensor and the PI
+* Worked with Gemini to make the script data human readable since it just outputted values in hexadecimal
+* We went through 4 different variations of the script before we arrived at one that showed the information in a concise and easy readable format
+* Concluded the first meeting
+
+Second Meeting:
 * Connected the sensor to the Raspberry Pi 5
 * Installed Ollama
 * Uninstalled Ollama

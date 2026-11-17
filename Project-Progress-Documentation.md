@@ -20,4 +20,8 @@ Second Meeting:
 * Using Closed-Form Continuous Time (CfC) network instead of LiquidAI LFM models because it is a more efficient use of resources
 * Installed torch
 * Tested first AI script
-* Tweaked some parts of the AI script to make the location of the object more understandable and presentable for demo 1
+* Tweaked some parts of the AI script to make the location of the object more understandable and presentable for demo
+* Used Gemini to create a script that allows the sensor to collect data that the AI on the PI will be trained on
+* Ran one iteration of the training data script and ran into a problem where we collected no data. We eventually found out that the sensor's connections to the PI had been wrong, causing it to not collect any data from the sensor
+* After fixing the wiring problem with the sensor, we ran two iterations of the training data script
+* Concluded the second meeting after getting desirable results and a text display in the Raspberry PI command prompt

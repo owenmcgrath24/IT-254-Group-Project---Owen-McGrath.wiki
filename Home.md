@@ -13,6 +13,6 @@ For the sensor we are using the JMT HLK-LD2450 24GHz Trajectory Sensor which we 
 
 The connections between the sensor module and the Raspberry Pi in table form is included as a photo in this repository: [Link](https://github.com/owenmcgrath24/IT-254-Group-Project---Owen-McGrath/blob/main/Radar%20to%20Pi%20Connections.png)
 
-A diagram of the sensor module is also included: [Link](url)
+A diagram of the sensor module is also included: [Link](https://github.com/owenmcgrath24/IT-254-Group-Project---Owen-McGrath/blob/main/Sensor%20Diagram.png)
 
 My contributions to the project include writing part of our progress documentation and assisting with setting up the AI script on the Raspberry Pi. I also helped with training the AI to do the differentiating and setting up the display.

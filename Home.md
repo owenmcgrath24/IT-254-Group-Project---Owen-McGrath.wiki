@@ -15,4 +15,4 @@ The connections between the sensor module and the Raspberry pi in table form is 
 
 A diagram of the sensor module is also included.
 
-My contributions to the project include writing part of our progress documentation and assisting with setting up the AI script on the Raspberry Pi. I also helped with training the AI to do the differentiaitng and setting up the display.
+My contributions to the project include writing part of our progress documentation and assisting with setting up the AI script on the Raspberry Pi. I also helped with training the AI to do the differentiating and setting up the display.

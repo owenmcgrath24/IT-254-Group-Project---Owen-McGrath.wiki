@@ -4,7 +4,7 @@ For our IT 254 Group Project we are using a radar sensor that we bought to make 
 
 Some practical applications for our project are firefighting, police rescues (like with hostages), and for security (like detecting if a criminal breaks into a home or building).
 
-For this project we determined that the hardware that we need is a display to show if there is a human nearby or not, a 24Ghz mmWave human presence detector (sensor), a Raspberry Pi 5, and an Arduino.
+For this project we determined that the hardware that we need is a display to show if there is a human nearby or not, a 24Ghz mmWave human presence detector (sensor), a Raspberry Pi 5, and cables from our Arduino kit.
 
 For the display we are planning on using a standard monitor as this is the most cost effective option.
 

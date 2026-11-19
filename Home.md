@@ -1,6 +1,6 @@
 Welcome to the IT-254-Group-Project---Owen-McGrath wiki!
 
-For our IT 254 Group Project we are using a radar sensor that we bought to make a working heartbeat sensor/radar that can detect people through walls and show the direction of the person in range. For our AI integration we made a script to make the data from the sensor readable and trained an AI model to differentiate between when a human is walking, crawling, and falling.
+For our IT 254 Group Project we are using a radar sensor that we bought to make a working heartbeat sensor/radar that can detect people through walls and show the direction of the person in range. For our AI integration we made a script to make the data from the sensor readable and trained an AI model to differentiate between when a human is walking, crawling, and falling and when the room is empty.
 
 Some practical applications for our project are firefighting, police rescues (like with hostages), and for security (like detecting if a criminal breaks into a home or building).
 

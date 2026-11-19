@@ -23,8 +23,10 @@ Second Meeting:
 * Tweaked some parts of the AI script to make the location of the object more understandable and presentable for demo
 * Used Gemini to create a script that allows the sensor to collect data that the AI on the PI will be trained on
 * Ran one iteration of the training data script and ran into a problem where we collected no data. We eventually found out that the sensor's connections to the PI had been wrong, causing it to not collect any data from the sensor
-* After fixing the wiring problem with the sensor, we ran two iterations of the training data script
+* After fixing the wiring problem with the sensor, we ran two iterations of the training data script. For this meeting we trained it on a human walking in an empty room
 * Concluded the second meeting after getting desirable results and a text display in the Raspberry PI command prompt
 
 Third Meeting:
-* Hasn't occurred yet but will likely work on and hopefully get a working visual display and train the AI to detect different states that a human is in
+* Connected the sensor to the Raspberry Pi 5
+* Trained model on crawling, and falling
+* Set up the visual display to go with the data and make it more presentable to people

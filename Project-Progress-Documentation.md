@@ -28,5 +28,18 @@ Second Meeting:
 
 Third Meeting:
 * Connected the sensor to the Raspberry Pi 5
-* Trained model on crawling, and falling
-* Set up the visual display to go with the data and make it more presentable to people
+* Trained model on crawling, and falling using the data we gave it
+* Test the model
+* The model significantly underperformed
+* Moved to Old Union to find a better space to train the model
+* We re-set everything up and connected the Pi to a new monitor in Old Union
+* We verified that the sensor was working correctly
+* We retrained the model by using more iterations and scenarios for data
+* Despite this the model still underperformed
+* After doing some research we found out that the sensor we are using cannot detect changes in height so we removed the crawling state and changed it to standing still
+* We also changed the fields in our python files called data_logger.py and test6.py in order to reflect our swap of standing still for crawling
+* Because of our findings we also removed the falling class from the python file for the AI model
+* We retrained the model and the model is now in a workable state
+* We used Gemini to help us make a script to visually display the data in a radar-like format
+* We tested the script and determined that it works well
+* Concluded the third meeting

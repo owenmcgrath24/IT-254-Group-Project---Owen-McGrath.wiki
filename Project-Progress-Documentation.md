@@ -43,3 +43,6 @@ Third Meeting:
 * We used Gemini to help us make a script to visually display the data in a radar-like format
 * We tested the script and determined that it works well
 * Concluded the third meeting
+
+12/1 Class:
+* Presented our final demo for the project to Professor Javadi

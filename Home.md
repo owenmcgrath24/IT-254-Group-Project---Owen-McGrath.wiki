@@ -6,15 +6,15 @@ Some practical applications for our project are firefighting, police rescues (li
 
 For this project we determined that the hardware that we need is a display to show if there is a human nearby or not, a 24Ghz mmWave human presence detector (sensor), a Raspberry Pi 5, and cables from our Arduino kit.
 
-For the display we are planning on using a standard monitor as this is the most cost effective option.
+For the display we are planning on using a standard monitor as this is the most cost effective option. We ended up using the same monitor that was connected to the Raspberry Pi and displaying the graphical interface in a pop-up window.
 
-For the sensor we are using the JMT HLK-LD2450 24GHz Trajectory Sensor which we bought from Amazon. The link is below:
+For the sensor we are using the JMT HLK-LD2450 24GHz Trajectory Sensor which we bought from Amazon. This sensor has a range of 8 meters (about 26 feet), and for the detection angle and azimuth of +/- 60 degrees and a tilt of +/- 35 degrees. This range and detection zone is plentiful for our purposes and good for the price, leading us to pick it. The Amazon link for the sensor is below:
 [Link](https://www.amazon.com/dp/B0CGNMCTRC?lv=shuf&crid=9ADOJ38J4V9M&keywords=24%2Bghz%2Bmmwave%2Bpresence%2Bsensor&sprefix=24%2Bghz%2Caps%2C124&th=1&dib_tag=se&dib=eyJ2IjoiMSJ9.WHTfjclpe1YJVPHiE7t87HldwYrcNCaLtbl-6ToFctkhVAB1RuAnwuTZVsvUi8nUWWTbSWc_x0jsWAyGQ1r8LOTXOYlRs6kSA4GRgPII6VjZtUvt-DqPEm17jdklRiTAcXowa7wznQXIuSTgq4VOJeuikcDDsZAY772rJWMiZRSdXl3m-OulVd5DxGh0KeiO2GDQwwNERzxJuO8HgfaeAmNRcTaFQrRFzmgq25Drn18.H8XqLWKXP7U4hI8mJ_o33GPT1__0TEH48cyLCtG5GLU&qid=1792093985&sr=8-5&channelId=500&ref_=sr_1_5&plpRedirect=mhFallback)
 
-To hold up the HLK-LD2450 sensor we modeled and printed a holder for the sensor. The stl file for this holder is included in the repository: [Link](https://github.com/owenmcgrath24/IT-254-Group-Project---Owen-McGrath/blob/main/The%20Dawgs%20stand.stl)
+To hold up the HLK-LD2450 sensor we modeled and printed a holder for the sensor. Its dimensions are 45.0 mm (height) x 20.0 mm (width) and the slot for the sensor is 2.0 mm thick. The stl file for this holder is included in the repository: [Link](https://github.com/owenmcgrath24/IT-254-Group-Project---Owen-McGrath/blob/main/The%20Dawgs%20stand.stl)
 
-The connections between the sensor module and the Raspberry Pi in table form is included as a photo in this repository: [Link](https://github.com/owenmcgrath24/IT-254-Group-Project---Owen-McGrath/blob/main/Radar%20to%20Pi%20Connections.png)
+The connections between the sensor module and the Raspberry Pi in table form is included as a photo in this repository. Here is the link: [Link](https://github.com/owenmcgrath24/IT-254-Group-Project---Owen-McGrath/blob/main/Radar%20to%20Pi%20Connections.png)
 
-A diagram of the sensor module is also included: [Link](https://github.com/owenmcgrath24/IT-254-Group-Project---Owen-McGrath/blob/main/Sensor%20Diagram.png)
+A diagram of the sensor module which we got from the Amazon link is also included in this repository. It shows the dimensions of the sensor module, the interface type, and the ports included on the sensor. Here is the direct link to it. [Link](https://github.com/owenmcgrath24/IT-254-Group-Project---Owen-McGrath/blob/main/Sensor%20Diagram.png)
 
-My contributions to the project include writing part of our progress documentation and assisting with setting up the AI script on the Raspberry Pi. I also helped with training the AI to do the differentiating between when a human is walking or stading still and setting up the display.
+My contributions to the project include writing part of our progress documentation and assisting with setting up the AI script on the Raspberry Pi. I also helped with training the AI to do the differentiating between when a human is walking or standing still and setting up the display during our third meeting.

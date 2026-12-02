@@ -1,5 +1,4 @@
 # Fall 2026 IT 254 Group Project - Group 3 (The Dawgs)
-
 ## **Overview**
 For our IT 254 Group Project we are using a sensor that we bought to make a working heartbeat sensor/radar that can detect people through walls and most objects and show the direction of the person in range. The results from the sensor will be visually displayed on a radar-like screen on the monitor being used by the Raspberry Pi. For our AI integration we worked with Gemini to make a script which converted the unreadable hexadecimal values into values readable by humans. In order to make the data readable we had the script output via text the person's outward distance (from the sensor) and how far to the left or right of the sensor. While this was useful and is still included we eventually switched to the graphical display which didn't need the conversion. We also integrated AI by training an AI model to differentiate between three different states: an empty room, when a human is walking, and when a human is standing still.
 
@@ -29,7 +28,7 @@ A diagram of the sensor module which we got from the Amazon link is also include
 Also included in this repository is all the python files that we made and used during the time we worked on this project. As there are a lot I will not link them here. Refer to the Code tab to see all these files.
 
 ## **Running the script**
-In order to run the main script used for our project, finished_product.py, you need to type this into the Raspberry Pi command prompt:
+In order to run the main script used for our project, "finished_product.py", you need to type this into the Raspberry Pi command prompt:
 
 `cd Desktop/python3 `  
 `finished_product.py`

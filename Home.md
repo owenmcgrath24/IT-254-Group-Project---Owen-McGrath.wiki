@@ -30,6 +30,5 @@ Also included in this repository is all the python files that we made and used d
 
 ## **Running the script**
 In order to run the main script used for our project, finished_product.py, you need to type this into the Raspberry Pi command prompt:
-`cd Desktop/
-
+`cd Desktop/  
 python3 finished_product.py`

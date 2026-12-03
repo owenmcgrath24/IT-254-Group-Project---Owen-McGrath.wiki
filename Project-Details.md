@@ -5,7 +5,7 @@ For our IT 254 Group Project we are using a sensor that we bought to make a work
 ## **AI Integration**
 For our AI integration we worked with Gemini to make a script which converted the unreadable hexadecimal values into values readable by humans. In order to make the data readable we had the script output via text the person's outward distance (from the sensor) and how far to the left or right of the sensor. While this was useful and is still included we eventually switched to the graphical display which didn't need the conversion. We also integrated AI by training an AI model to differentiate between three different states: an empty room, when a human is walking, and when a human is standing still.
 
-We also decided to switch to using a Closed-Form Continuous Time (CfC) network instead of LiquidAI LFM models during our second meeting because we found it to be a more efficient use of resources and it made more sense for our specific project.
+We also decided to switch to using a Closed-Form Continuous Time (CfC) network instead of LiquidAI LFM models during our second meeting because we found it to be a more efficient use of resources and it made more sense for our specific project. We installed the CfC network through Torch.
 
 ## **Applications**
 Some practical applications for our project are firefighting, police rescues (like with hostages), and for security (like detecting if a criminal breaks into a home or building). Because the radar can locate people through walls and behind objects it can be useful for identifying where people are and if there is anyone which is applicable to these real life scenarios.
